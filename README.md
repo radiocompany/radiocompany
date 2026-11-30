@@ -1,7 +1,8 @@
-<img width="1500" height="500" alt="Tumblr_l_7185606345966" src="https://github.com/user-attachments/assets/be34ecf4-d74b-4d0e-9631-3951a55635b1" />
+<img width="500" height="167" alt="722899706-be34ecf4-d74b-4d0e-9631-3951a55635b1(3)" src="https://github.com/user-attachments/assets/61e82221-5d4b-4fa8-8543-ae0473a7f143" />
+
 
 
 wip woah.
 
-<img width="1500" height="500" alt="Tumblr_l_7202150072428" src="https://github.com/user-attachments/assets/b75f364e-198d-4f7e-bdd6-008b692a3730" />
+<img width="500" height="167" alt="722899706-be34ecf4-d74b-4d0e-9631-3951a55635b1(4)" src="https://github.com/user-attachments/assets/22662e54-4408-4a49-8b1d-b865fa6dc188" />
 
