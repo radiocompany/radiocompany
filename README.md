@@ -1,4 +1,5 @@
-<img width="1500" height="500" alt="Untitled208_20261129181354" src="https://github.com/user-attachments/assets/0fae139a-179a-4883-b437-e67868f48c19" />
+<img width="1500" height="500" alt="Tumblr_l_7185606345966" src="https://github.com/user-attachments/assets/be34ecf4-d74b-4d0e-9631-3951a55635b1" />
+
 
 wip woah.
 
