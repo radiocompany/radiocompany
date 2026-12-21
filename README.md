@@ -3,6 +3,7 @@
 </div>
  &nbsp;<div align="center">
 adam or jack + [more]()
+   &nbsp;<div align="center">
   very mentally unstable individual , iwec ALWAYS.
 </div>
  &nbsp;<div align="center">
